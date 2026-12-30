@@ -88,10 +88,10 @@ info:
     - link: https://runestone.academy/runestone/books/published/csawesome/Unit1-Getting-Started/topic-1-2-java-intro.html	
       title: Introduction to Java
   additional_practice:
-    - link: https://practiceit.cs.washington.edu/problem/view/bjp5/chapter1/s10-Shaq
-      title: Shaq
-    - link: https://practiceit.cs.washington.edu/problem/view/bjp5/chapter1/s15-printlnSlashes
-      title: Printing Slashes
+    - link: https://web.archive.org/web/20240914072457/https://practiceit.cs.washington.edu/problem/view/bjp5/chapter1/s10-Shaq
+      title: Shaq (archived exercise)
+    - link: https://web.archive.org/web/20240914125855/https://practiceit.cs.washington.edu/problem/view/bjp5/chapter1/s15-printlnSlashes
+      title: Printing Slashes (archived exercise)
 
 tags:
   - datatypes
