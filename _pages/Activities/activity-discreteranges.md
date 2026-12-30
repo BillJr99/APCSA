@@ -268,11 +268,11 @@ info:
     - "Variables and Assignments Review (Part 1.8.1): <a href=\"https://runestone.academy/runestone/books/published/csawesome/Unit1-Getting-Started/topic-1-8-practice-coding.html\">https://runestone.academy/runestone/books/published/csawesome/Unit1-Getting-Started/topic-1-8-practice-coding.html</a>"
     
   try_own:
-    - "Variables and Assignments Review (Part 1.8.2): <a href=\"https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit1-Getting-Started/topic-1-8-practice-mixed-code.html\">https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit1-Getting-Started/topic-1-8-practice-mixed-code.html</a>"
+    - "Variables and Assignments Review (Part 1.8.2): <a href=\"https://runestone.academy/ns/books/published/csawesome/Unit1-Getting-Started/topic-1-8-practice-mixed-code.html\">Mixed Up Code Practice</a>"
     - "Practice Coding: <a href=\"https://runestone.academy/runestone/books/published/csawesome/Unit1-Getting-Started/topic-1-8-practice-coding.html\">https://runestone.academy/runestone/books/published/csawesome/Unit1-Getting-Started/topic-1-8-practice-coding.html</a>"
-    - "BJP5 1.10 - Shaq: <a href=\"https://practiceit.cs.washington.edu/problem/view/bjp5/chapter1/s10-Shaq\">https://practiceit.cs.washington.edu/problem/view/bjp5/chapter1/s10-Shaq</a>"
-    - "BJP5 1.14 - testofKnowledge: <a href=\"https://practiceit.cs.washington.edu/problem/view/bjp5/chapter1/s14-TestOfKnowledge\">https://practiceit.cs.washington.edu/problem/view/bjp5/chapter1/s14-TestOfKnowledge</a>"
-    - "BJP5 1.15 - printlnSlashes: <a href=\"https://practiceit.cs.washington.edu/problem/view/bjp5/chapter1/s15-printlnSlashes\">https://practiceit.cs.washington.edu/problem/view/bjp5/chapter1/s15-printlnSlashes</a>"
+    - "BJP5 1.10: <a href=\"https://web.archive.org/web/20240914072457/https://practiceit.cs.washington.edu/problem/view/bjp5/chapter1/s10-Shaq\">Shaq (archived exercise)</a>"
+    - "BJP5 1.14: <a href=\"https://web.archive.org/web/20240816173200/https://practiceit.cs.washington.edu/problem/view/bjp5/chapter1/s14-TestOfKnowledge\">TestOfKnowledge (archived exercise)</a>"
+    - "BJP5 1.15: <a href=\"https://web.archive.org/web/20240914125855/https://practiceit.cs.washington.edu/problem/view/bjp5/chapter1/s15-printlnSlashes\">Printing Slashes (archived exercise)</a>"
     - Write a program that displays the area of a circle that has radius 8.5 using the formula <span>\(A=\pi r^{2}\)</span>.  Identify the variables needed in your program.  What is the algorithm?  What should the output display?
 tags:
   - datatypes
