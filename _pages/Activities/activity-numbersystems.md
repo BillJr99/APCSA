@@ -9,8 +9,8 @@ info:
     - To identify the number systems that represent common data types
     - To model colors according to their RGB encoding
   models:
-    - model: |   
-        <img src="https://web.archive.org/web/20210914234518im_/https://www.asciitable.com/index/asciifull.gif" alt="ASCII Table">
+    - model: |
+        <a href="https://www.asciitable.com/">Look up each character in the ASCII table.</a> Use the Dec column for decimal values and LF for the newline character.
       title: ASCII Table
       questions:
         - What is the decimal representation for the character <code>'A'</code>?  How about the newline character <code>\n</code>?
